@@ -1,0 +1,1070 @@
+{
+  "dataPadrao": {
+    "AC - INTERIOR": {
+      "base": 87.15,
+      "kg_extra": 20.47,
+      "prazo": "20 - 28 Dias"
+    },
+    "AC - CAPITAL": {
+      "base": 41.04,
+      "kg_extra": 11.7,
+      "prazo": "20 - 28 Dias"
+    },
+    "AL - INTERIOR": {
+      "base": 73.32,
+      "kg_extra": 17.5,
+      "prazo": "14 - 18 Dias"
+    },
+    "AL - CAPITAL": {
+      "base": 34.21,
+      "kg_extra": 9.49,
+      "prazo": "14 - 18 Dias"
+    },
+    "AM - INTERIOR": {
+      "base": 73.32,
+      "kg_extra": 17.5,
+      "prazo": "20 - 28 Dias"
+    },
+    "AM - CAPITAL": {
+      "base": 34.21,
+      "kg_extra": 9.49,
+      "prazo": "20 - 28 Dias"
+    },
+    "AP - INTERIOR": {
+      "base": 73.32,
+      "kg_extra": 17.5,
+      "prazo": "20 - 28 Dias"
+    },
+    "AP - CAPITAL": {
+      "base": 34.21,
+      "kg_extra": 9.49,
+      "prazo": "20 - 28 Dias"
+    },
+    "BA - INTERIOR": {
+      "base": 32.52,
+      "kg_extra": 11.09,
+      "prazo": "14 - 18 Dias"
+    },
+    "BA - CAPITAL": {
+      "base": 25.54,
+      "kg_extra": 6.7,
+      "prazo": "14 - 18 Dias"
+    },
+    "CE - INTERIOR": {
+      "base": 53.65,
+      "kg_extra": 14.08,
+      "prazo": "14 - 18 Dias"
+    },
+    "CE - CAPITAL": {
+      "base": 28.5,
+      "kg_extra": 7.65,
+      "prazo": "10 - 14 Dias"
+    },
+    "DF - CAPITAL": {
+      "base": 22.81,
+      "kg_extra": 5.81,
+      "prazo": "10 - 14 Dias"
+    },
+    "ES - INTERIOR": {
+      "base": 26.99,
+      "kg_extra": 9.89,
+      "prazo": "10 - 14 Dias"
+    },
+    "ES - CAPITAL": {
+      "base": 22.81,
+      "kg_extra": 5.81,
+      "prazo": "10 - 14 Dias"
+    },
+    "GO - INTERIOR": {
+      "base": 26.99,
+      "kg_extra": 9.89,
+      "prazo": "14 - 18 Dias"
+    },
+    "GO - CAPITAL": {
+      "base": 22.81,
+      "kg_extra": 5.81,
+      "prazo": "10 - 14 Dias"
+    },
+    "MA - INTERIOR": {
+      "base": 73.32,
+      "kg_extra": 17.5,
+      "prazo": "14 - 18 Dias"
+    },
+    "MA - CAPITAL": {
+      "base": 34.21,
+      "kg_extra": 9.49,
+      "prazo": "14 - 18 Dias"
+    },
+    "MG - INTERIOR": {
+      "base": 26.99,
+      "kg_extra": 9.89,
+      "prazo": "10 - 14 Dias"
+    },
+    "MG - CAPITAL": {
+      "base": 22.81,
+      "kg_extra": 5.81,
+      "prazo": "14 - 18 Dias"
+    },
+    "MS - INTERIOR": {
+      "base": 26.99,
+      "kg_extra": 9.89,
+      "prazo": "10 - 14 Dias"
+    },
+    "MS - CAPITAL": {
+      "base": 22.81,
+      "kg_extra": 5.81,
+      "prazo": "8 - 10 Dias"
+    },
+    "MT - INTERIOR": {
+      "base": 32.52,
+      "kg_extra": 11.09,
+      "prazo": "14 - 18 Dias"
+    },
+    "MT - CAPITAL": {
+      "base": 25.54,
+      "kg_extra": 6.7,
+      "prazo": "10 - 14 Dias"
+    },
+    "PA - INTERIOR": {
+      "base": 53.65,
+      "kg_extra": 14.08,
+      "prazo": "20 - 28 Dias"
+    },
+    "PA - CAPITAL": {
+      "base": 28.5,
+      "kg_extra": 7.65,
+      "prazo": "15 - 20 Dias"
+    },
+    "PB - INTERIOR": {
+      "base": 73.32,
+      "kg_extra": 17.5,
+      "prazo": "14 - 18 Dias"
+    },
+    "PB - CAPITAL": {
+      "base": 34.21,
+      "kg_extra": 9.49,
+      "prazo": "14 - 18 Dias"
+    },
+    "PE - INTERIOR": {
+      "base": 53.65,
+      "kg_extra": 14.08,
+      "prazo": "14 - 18 Dias"
+    },
+    "PE - CAPITAL": {
+      "base": 28.5,
+      "kg_extra": 7.65,
+      "prazo": "14 - 18 Dias"
+    },
+    "PI - INTERIOR": {
+      "base": 73.32,
+      "kg_extra": 17.5,
+      "prazo": "14 - 18 Dias"
+    },
+    "PI - CAPITAL": {
+      "base": 34.21,
+      "kg_extra": 9.49,
+      "prazo": "14 - 18 Dias"
+    },
+    "PR - INTERIOR": {
+      "base": 26.99,
+      "kg_extra": 9.89,
+      "prazo": "10 - 14 Dias"
+    },
+    "PR - CAPITAL": {
+      "base": 22.81,
+      "kg_extra": 5.81,
+      "prazo": "10 - 14 Dias"
+    },
+    "RJ - INTERIOR": {
+      "base": 26.99,
+      "kg_extra": 9.89,
+      "prazo": "10 - 14 Dias"
+    },
+    "RJ - CAPITAL": {
+      "base": 22.81,
+      "kg_extra": 5.81,
+      "prazo": "14 - 18 Dias"
+    },
+    "RN - INTERIOR": {
+      "base": 73.32,
+      "kg_extra": 17.5,
+      "prazo": "14 - 18 Dias"
+    },
+    "RN - CAPITAL": {
+      "base": 34.21,
+      "kg_extra": 9.49,
+      "prazo": "14 - 18 Dias"
+    },
+    "RO - INTERIOR": {
+      "base": 73.32,
+      "kg_extra": 17.5,
+      "prazo": "20 - 28 Dias"
+    },
+    "RO - CAPITAL": {
+      "base": 34.21,
+      "kg_extra": 9.49,
+      "prazo": "15 - 20 Dias"
+    },
+    "RR - INTERIOR": {
+      "base": 87.15,
+      "kg_extra": 20.47,
+      "prazo": "20 - 28 Dias"
+    },
+    "RR - CAPITAL": {
+      "base": 41.04,
+      "kg_extra": 11.7,
+      "prazo": "20 - 28 Dias"
+    },
+    "RS - INTERIOR": {
+      "base": 26.99,
+      "kg_extra": 9.89,
+      "prazo": "10 - 14 Dias"
+    },
+    "RS - CAPITAL": {
+      "base": 22.81,
+      "kg_extra": 5.81,
+      "prazo": "10 - 14 Dias"
+    },
+    "SC - INTERIOR": {
+      "base": 26.99,
+      "kg_extra": 9.89,
+      "prazo": "10 - 14 Dias"
+    },
+    "SC - CAPITAL": {
+      "base": 22.81,
+      "kg_extra": 5.81,
+      "prazo": "10 - 14 Dias"
+    },
+    "SE - INTERIOR": {
+      "base": 73.32,
+      "kg_extra": 17.5,
+      "prazo": "14 - 18 Dias"
+    },
+    "SE - CAPITAL": {
+      "base": 34.21,
+      "kg_extra": 9.49,
+      "prazo": "14 - 18 Dias"
+    },
+    "SP - INTERIOR": {
+      "base": 19.15,
+      "kg_extra": 3.94,
+      "prazo": "14 - 18 Dias"
+    },
+    "SP - CAPITAL": {
+      "base": 12.36,
+      "kg_extra": 2.97,
+      "prazo": "10 - 14 Dias"
+    },
+    "TO - INTERIOR": {
+      "base": 53.65,
+      "kg_extra": 14.08,
+      "prazo": "14 - 18 Dias"
+    },
+    "TO - CAPITAL": {
+      "base": 28.5,
+      "kg_extra": 7.65,
+      "prazo": "10 - 14 Dias"
+    }
+  },
+  "dataExpressa": {
+    "AC - INTERIOR": {
+      "base": 105.41,
+      "kg_extra": 37.3,
+      "prazo": "5 - 10 Dias"
+    },
+    "AC - CAPITAL": {
+      "base": 80.96,
+      "kg_extra": 31.05,
+      "prazo": "5 - 10 Dias"
+    },
+    "AL - INTERIOR": {
+      "base": 88.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "AL - CAPITAL": {
+      "base": 68,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "AM - INTERIOR": {
+      "base": 88.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "AM - CAPITAL": {
+      "base": 68,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "AP - INTERIOR": {
+      "base": 88.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "AP - CAPITAL": {
+      "base": 68,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "BA - INTERIOR": {
+      "base": 63.97,
+      "kg_extra": 20.01,
+      "prazo": "5 - 10 Dias"
+    },
+    "BA - CAPITAL": {
+      "base": 45.32,
+      "kg_extra": 14.41,
+      "prazo": "5 - 10 Dias"
+    },
+    "CE - INTERIOR": {
+      "base": 77.5,
+      "kg_extra": 25.98,
+      "prazo": "5 - 10 Dias"
+    },
+    "CE - CAPITAL": {
+      "base": 58.29,
+      "kg_extra": 20.33,
+      "prazo": "5 - 10 Dias"
+    },
+    "DF - CAPITAL": {
+      "base": 32.38,
+      "kg_extra": 10.69,
+      "prazo": "4 - 8 Dias"
+    },
+    "ES - INTERIOR": {
+      "base": 49.85,
+      "kg_extra": 16.15,
+      "prazo": "4 - 8 Dias"
+    },
+    "ES - CAPITAL": {
+      "base": 32.38,
+      "kg_extra": 10.69,
+      "prazo": "4 - 8 Dias"
+    },
+    "GO - INTERIOR": {
+      "base": 49.85,
+      "kg_extra": 16.15,
+      "prazo": "5 - 10 Dias"
+    },
+    "GO - CAPITAL": {
+      "base": 32.38,
+      "kg_extra": 10.69,
+      "prazo": "5 - 10 Dias"
+    },
+    "MA - INTERIOR": {
+      "base": 88.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "MA - CAPITAL": {
+      "base": 68,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "MG - INTERIOR": {
+      "base": 49.85,
+      "kg_extra": 16.15,
+      "prazo": "5 - 10 Dias"
+    },
+    "MG - CAPITAL": {
+      "base": 32.38,
+      "kg_extra": 10.69,
+      "prazo": "5 - 10 Dias"
+    },
+    "MS - INTERIOR": {
+      "base": 49.85,
+      "kg_extra": 16.15,
+      "prazo": "5 - 10 Dias"
+    },
+    "MS - CAPITAL": {
+      "base": 32.38,
+      "kg_extra": 10.69,
+      "prazo": "4 - 8 Dias"
+    },
+    "MT - INTERIOR": {
+      "base": 63.97,
+      "kg_extra": 20.01,
+      "prazo": "5 - 10 Dias"
+    },
+    "MT - CAPITAL": {
+      "base": 45.32,
+      "kg_extra": 14.41,
+      "prazo": "5 - 10 Dias"
+    },
+    "PA - INTERIOR": {
+      "base": 77.5,
+      "kg_extra": 25.98,
+      "prazo": "5 - 10 Dias"
+    },
+    "PA - CAPITAL": {
+      "base": 58.29,
+      "kg_extra": 20.33,
+      "prazo": "5 - 10 Dias"
+    },
+    "PB - INTERIOR": {
+      "base": 88.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "PB - CAPITAL": {
+      "base": 68,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "PE - INTERIOR": {
+      "base": 77.5,
+      "kg_extra": 25.98,
+      "prazo": "5 - 10 Dias"
+    },
+    "PE - CAPITAL": {
+      "base": 58.29,
+      "kg_extra": 20.33,
+      "prazo": "5 - 10 Dias"
+    },
+    "PI - INTERIOR": {
+      "base": 88.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "PI - CAPITAL": {
+      "base": 68,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "PR - INTERIOR": {
+      "base": 49.85,
+      "kg_extra": 16.15,
+      "prazo": "5 - 10 Dias"
+    },
+    "PR - CAPITAL": {
+      "base": 32.38,
+      "kg_extra": 10.69,
+      "prazo": "4 - 8 Dias"
+    },
+    "RJ - INTERIOR": {
+      "base": 49.85,
+      "kg_extra": 16.15,
+      "prazo": "4 - 8 Dias"
+    },
+    "RJ - CAPITAL": {
+      "base": 32.38,
+      "kg_extra": 10.69,
+      "prazo": "5 - 10 Dias"
+    },
+    "RN - INTERIOR": {
+      "base": 88.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "RN - CAPITAL": {
+      "base": 68,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "RO - INTERIOR": {
+      "base": 88.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "RO - CAPITAL": {
+      "base": 68,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "RR - INTERIOR": {
+      "base": 105.41,
+      "kg_extra": 37.3,
+      "prazo": "5 - 10 Dias"
+    },
+    "RR - CAPITAL": {
+      "base": 80.96,
+      "kg_extra": 31.05,
+      "prazo": "5 - 10 Dias"
+    },
+    "RS - INTERIOR": {
+      "base": 49.85,
+      "kg_extra": 16.15,
+      "prazo": "5 - 10 Dias"
+    },
+    "RS - CAPITAL": {
+      "base": 32.38,
+      "kg_extra": 10.69,
+      "prazo": "4 - 8 Dias"
+    },
+    "SC - INTERIOR": {
+      "base": 49.85,
+      "kg_extra": 16.15,
+      "prazo": "4 - 8 Dias"
+    },
+    "SC - CAPITAL": {
+      "base": 32.38,
+      "kg_extra": 10.69,
+      "prazo": "4 - 8 Dias"
+    },
+    "SE - INTERIOR": {
+      "base": 88.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "SE - CAPITAL": {
+      "base": 68,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "SP - INTERIOR": {
+      "base": 22.73,
+      "kg_extra": 5.38,
+      "prazo": "5 - 10 Dias"
+    },
+    "SP - CAPITAL": {
+      "base": 12.36,
+      "kg_extra": 2.97,
+      "prazo": "5 - 10 Dias"
+    },
+    "TO - INTERIOR": {
+      "base": 77.5,
+      "kg_extra": 25.98,
+      "prazo": "5 - 10 Dias"
+    },
+    "TO - CAPITAL": {
+      "base": 58.29,
+      "kg_extra": 20.33,
+      "prazo": "4 - 8 Dias"
+    }
+  },
+  "dataPadrao70": {
+    "AC - INTERIOR": {
+      "base": 166.15,
+      "kg_extra": 20.47,
+      "prazo": "20 - 28 Dias"
+    },
+    "AC - CAPITAL": {
+      "base": 120.04,
+      "kg_extra": 11.7,
+      "prazo": "20 - 28 Dias"
+    },
+    "AL - INTERIOR": {
+      "base": 152.32,
+      "kg_extra": 17.5,
+      "prazo": "14 - 18 Dias"
+    },
+    "AL - CAPITAL": {
+      "base": 113.21,
+      "kg_extra": 9.49,
+      "prazo": "14 - 18 Dias"
+    },
+    "AM - INTERIOR": {
+      "base": 152.32,
+      "kg_extra": 17.5,
+      "prazo": "20 - 28 Dias"
+    },
+    "AM - CAPITAL": {
+      "base": 113.21,
+      "kg_extra": 9.49,
+      "prazo": "20 - 28 Dias"
+    },
+    "AP - INTERIOR": {
+      "base": 152.32,
+      "kg_extra": 17.5,
+      "prazo": "20 - 28 Dias"
+    },
+    "AP - CAPITAL": {
+      "base": 113.21,
+      "kg_extra": 9.49,
+      "prazo": "20 - 28 Dias"
+    },
+    "BA - INTERIOR": {
+      "base": 111.52,
+      "kg_extra": 11.09,
+      "prazo": "14 - 18 Dias"
+    },
+    "BA - CAPITAL": {
+      "base": 104.54,
+      "kg_extra": 6.7,
+      "prazo": "14 - 18 Dias"
+    },
+    "CE - INTERIOR": {
+      "base": 132.65,
+      "kg_extra": 14.08,
+      "prazo": "14 - 18 Dias"
+    },
+    "CE - CAPITAL": {
+      "base": 107.5,
+      "kg_extra": 7.65,
+      "prazo": "10 - 14 Dias"
+    },
+    "DF - CAPITAL": {
+      "base": 101.81,
+      "kg_extra": 5.81,
+      "prazo": "10 - 14 Dias"
+    },
+    "ES - INTERIOR": {
+      "base": 105.99,
+      "kg_extra": 9.89,
+      "prazo": "10 - 14 Dias"
+    },
+    "ES - CAPITAL": {
+      "base": 101.81,
+      "kg_extra": 5.81,
+      "prazo": "10 - 14 Dias"
+    },
+    "GO - INTERIOR": {
+      "base": 105.99,
+      "kg_extra": 9.89,
+      "prazo": "14 - 18 Dias"
+    },
+    "GO - CAPITAL": {
+      "base": 101.81,
+      "kg_extra": 5.81,
+      "prazo": "10 - 14 Dias"
+    },
+    "MA - INTERIOR": {
+      "base": 152.32,
+      "kg_extra": 17.5,
+      "prazo": "14 - 18 Dias"
+    },
+    "MA - CAPITAL": {
+      "base": 113.21,
+      "kg_extra": 9.49,
+      "prazo": "14 - 18 Dias"
+    },
+    "MG - INTERIOR": {
+      "base": 105.99,
+      "kg_extra": 9.89,
+      "prazo": "10 - 14 Dias"
+    },
+    "MG - CAPITAL": {
+      "base": 101.81,
+      "kg_extra": 5.81,
+      "prazo": "14 - 18 Dias"
+    },
+    "MS - INTERIOR": {
+      "base": 105.99,
+      "kg_extra": 9.89,
+      "prazo": "10 - 14 Dias"
+    },
+    "MS - CAPITAL": {
+      "base": 101.81,
+      "kg_extra": 5.81,
+      "prazo": "8 - 10 Dias"
+    },
+    "MT - INTERIOR": {
+      "base": 111.52,
+      "kg_extra": 11.09,
+      "prazo": "14 - 18 Dias"
+    },
+    "MT - CAPITAL": {
+      "base": 104.54,
+      "kg_extra": 6.7,
+      "prazo": "10 - 14 Dias"
+    },
+    "PA - INTERIOR": {
+      "base": 132.65,
+      "kg_extra": 14.08,
+      "prazo": "20 - 28 Dias"
+    },
+    "PA - CAPITAL": {
+      "base": 107.5,
+      "kg_extra": 7.65,
+      "prazo": "15 - 20 Dias"
+    },
+    "PB - INTERIOR": {
+      "base": 152.32,
+      "kg_extra": 17.5,
+      "prazo": "14 - 18 Dias"
+    },
+    "PB - CAPITAL": {
+      "base": 113.21,
+      "kg_extra": 9.49,
+      "prazo": "14 - 18 Dias"
+    },
+    "PE - INTERIOR": {
+      "base": 132.65,
+      "kg_extra": 14.08,
+      "prazo": "14 - 18 Dias"
+    },
+    "PE - CAPITAL": {
+      "base": 107.5,
+      "kg_extra": 7.65,
+      "prazo": "14 - 18 Dias"
+    },
+    "PI - INTERIOR": {
+      "base": 152.32,
+      "kg_extra": 17.5,
+      "prazo": "14 - 18 Dias"
+    },
+    "PI - CAPITAL": {
+      "base": 113.21,
+      "kg_extra": 9.49,
+      "prazo": "14 - 18 Dias"
+    },
+    "PR - INTERIOR": {
+      "base": 105.99,
+      "kg_extra": 9.89,
+      "prazo": "10 - 14 Dias"
+    },
+    "PR - CAPITAL": {
+      "base": 101.81,
+      "kg_extra": 5.81,
+      "prazo": "10 - 14 Dias"
+    },
+    "RJ - INTERIOR": {
+      "base": 105.99,
+      "kg_extra": 9.89,
+      "prazo": "10 - 14 Dias"
+    },
+    "RJ - CAPITAL": {
+      "base": 101.81,
+      "kg_extra": 5.81,
+      "prazo": "14 - 18 Dias"
+    },
+    "RN - INTERIOR": {
+      "base": 152.32,
+      "kg_extra": 17.5,
+      "prazo": "14 - 18 Dias"
+    },
+    "RN - CAPITAL": {
+      "base": 113.21,
+      "kg_extra": 9.49,
+      "prazo": "14 - 18 Dias"
+    },
+    "RO - INTERIOR": {
+      "base": 152.32,
+      "kg_extra": 17.5,
+      "prazo": "20 - 28 Dias"
+    },
+    "RO - CAPITAL": {
+      "base": 113.21,
+      "kg_extra": 9.49,
+      "prazo": "15 - 20 Dias"
+    },
+    "RR - INTERIOR": {
+      "base": 166.15,
+      "kg_extra": 20.47,
+      "prazo": "20 - 28 Dias"
+    },
+    "RR - CAPITAL": {
+      "base": 120.04,
+      "kg_extra": 11.7,
+      "prazo": "20 - 28 Dias"
+    },
+    "RS - INTERIOR": {
+      "base": 105.99,
+      "kg_extra": 9.89,
+      "prazo": "10 - 14 Dias"
+    },
+    "RS - CAPITAL": {
+      "base": 101.81,
+      "kg_extra": 5.81,
+      "prazo": "10 - 14 Dias"
+    },
+    "SC - INTERIOR": {
+      "base": 105.99,
+      "kg_extra": 9.89,
+      "prazo": "10 - 14 Dias"
+    },
+    "SC - CAPITAL": {
+      "base": 101.81,
+      "kg_extra": 5.81,
+      "prazo": "10 - 14 Dias"
+    },
+    "SE - INTERIOR": {
+      "base": 152.32,
+      "kg_extra": 17.5,
+      "prazo": "14 - 18 Dias"
+    },
+    "SE - CAPITAL": {
+      "base": 113.21,
+      "kg_extra": 9.49,
+      "prazo": "14 - 18 Dias"
+    },
+    "SP - INTERIOR": {
+      "base": 98.15,
+      "kg_extra": 3.94,
+      "prazo": "14 - 18 Dias"
+    },
+    "SP - CAPITAL": {
+      "base": 91.36,
+      "kg_extra": 2.97,
+      "prazo": "10 - 14 Dias"
+    },
+    "TO - INTERIOR": {
+      "base": 132.65,
+      "kg_extra": 14.08,
+      "prazo": "14 - 18 Dias"
+    },
+    "TO - CAPITAL": {
+      "base": 107.5,
+      "kg_extra": 7.65,
+      "prazo": "10 - 14 Dias"
+    }
+  },
+  "dataExpressa70": {
+    "AC - INTERIOR": {
+      "base": 184.41,
+      "kg_extra": 37.3,
+      "prazo": "5 - 10 Dias"
+    },
+    "AC - CAPITAL": {
+      "base": 159.96,
+      "kg_extra": 31.05,
+      "prazo": "5 - 10 Dias"
+    },
+    "AL - INTERIOR": {
+      "base": 167.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "AL - CAPITAL": {
+      "base": 147,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "AM - INTERIOR": {
+      "base": 167.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "AM - CAPITAL": {
+      "base": 147,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "AP - INTERIOR": {
+      "base": 167.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "AP - CAPITAL": {
+      "base": 147,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "BA - INTERIOR": {
+      "base": 142.97,
+      "kg_extra": 20.01,
+      "prazo": "5 - 10 Dias"
+    },
+    "BA - CAPITAL": {
+      "base": 124.32,
+      "kg_extra": 14.41,
+      "prazo": "5 - 10 Dias"
+    },
+    "CE - INTERIOR": {
+      "base": 156.5,
+      "kg_extra": 25.98,
+      "prazo": "5 - 10 Dias"
+    },
+    "CE - CAPITAL": {
+      "base": 137.29,
+      "kg_extra": 20.33,
+      "prazo": "5 - 10 Dias"
+    },
+    "DF - CAPITAL": {
+      "base": 111.38,
+      "kg_extra": 10.69,
+      "prazo": "4 - 8 Dias"
+    },
+    "ES - INTERIOR": {
+      "base": 128.85,
+      "kg_extra": 16.15,
+      "prazo": "4 - 8 Dias"
+    },
+    "ES - CAPITAL": {
+      "base": 111.38,
+      "kg_extra": 10.69,
+      "prazo": "4 - 8 Dias"
+    },
+    "GO - INTERIOR": {
+      "base": 128.85,
+      "kg_extra": 16.15,
+      "prazo": "5 - 10 Dias"
+    },
+    "GO - CAPITAL": {
+      "base": 111.38,
+      "kg_extra": 10.69,
+      "prazo": "5 - 10 Dias"
+    },
+    "MA - INTERIOR": {
+      "base": 167.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "MA - CAPITAL": {
+      "base": 147,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "MG - INTERIOR": {
+      "base": 128.85,
+      "kg_extra": 16.15,
+      "prazo": "5 - 10 Dias"
+    },
+    "MG - CAPITAL": {
+      "base": 111.38,
+      "kg_extra": 10.69,
+      "prazo": "5 - 10 Dias"
+    },
+    "MS - INTERIOR": {
+      "base": 128.85,
+      "kg_extra": 16.15,
+      "prazo": "5 - 10 Dias"
+    },
+    "MS - CAPITAL": {
+      "base": 111.38,
+      "kg_extra": 10.69,
+      "prazo": "4 - 8 Dias"
+    },
+    "MT - INTERIOR": {
+      "base": 142.97,
+      "kg_extra": 20.01,
+      "prazo": "5 - 10 Dias"
+    },
+    "MT - CAPITAL": {
+      "base": 124.32,
+      "kg_extra": 14.41,
+      "prazo": "5 - 10 Dias"
+    },
+    "PA - INTERIOR": {
+      "base": 156.5,
+      "kg_extra": 25.98,
+      "prazo": "5 - 10 Dias"
+    },
+    "PA - CAPITAL": {
+      "base": 137.29,
+      "kg_extra": 20.33,
+      "prazo": "5 - 10 Dias"
+    },
+    "PB - INTERIOR": {
+      "base": 167.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "PB - CAPITAL": {
+      "base": 147,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "PE - INTERIOR": {
+      "base": 156.5,
+      "kg_extra": 25.98,
+      "prazo": "5 - 10 Dias"
+    },
+    "PE - CAPITAL": {
+      "base": 137.29,
+      "kg_extra": 20.33,
+      "prazo": "5 - 10 Dias"
+    },
+    "PI - INTERIOR": {
+      "base": 167.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "PI - CAPITAL": {
+      "base": 147,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "PR - INTERIOR": {
+      "base": 128.85,
+      "kg_extra": 16.15,
+      "prazo": "5 - 10 Dias"
+    },
+    "PR - CAPITAL": {
+      "base": 111.38,
+      "kg_extra": 10.69,
+      "prazo": "4 - 8 Dias"
+    },
+    "RJ - INTERIOR": {
+      "base": 128.85,
+      "kg_extra": 16.15,
+      "prazo": "4 - 8 Dias"
+    },
+    "RJ - CAPITAL": {
+      "base": 111.38,
+      "kg_extra": 10.69,
+      "prazo": "5 - 10 Dias"
+    },
+    "RN - INTERIOR": {
+      "base": 167.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "RN - CAPITAL": {
+      "base": 147,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "RO - INTERIOR": {
+      "base": 167.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "RO - CAPITAL": {
+      "base": 147,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "RR - INTERIOR": {
+      "base": 184.41,
+      "kg_extra": 37.3,
+      "prazo": "5 - 10 Dias"
+    },
+    "RR - CAPITAL": {
+      "base": 159.96,
+      "kg_extra": 31.05,
+      "prazo": "5 - 10 Dias"
+    },
+    "RS - INTERIOR": {
+      "base": 128.85,
+      "kg_extra": 16.15,
+      "prazo": "5 - 10 Dias"
+    },
+    "RS - CAPITAL": {
+      "base": 111.38,
+      "kg_extra": 10.69,
+      "prazo": "4 - 8 Dias"
+    },
+    "SC - INTERIOR": {
+      "base": 128.85,
+      "kg_extra": 16.15,
+      "prazo": "4 - 8 Dias"
+    },
+    "SC - CAPITAL": {
+      "base": 111.38,
+      "kg_extra": 10.69,
+      "prazo": "4 - 8 Dias"
+    },
+    "SE - INTERIOR": {
+      "base": 167.96,
+      "kg_extra": 30.45,
+      "prazo": "5 - 10 Dias"
+    },
+    "SE - CAPITAL": {
+      "base": 147,
+      "kg_extra": 24.62,
+      "prazo": "5 - 10 Dias"
+    },
+    "SP - INTERIOR": {
+      "base": 101.73,
+      "kg_extra": 5.38,
+      "prazo": "5 - 10 Dias"
+    },
+    "SP - CAPITAL": {
+      "base": 91.36,
+      "kg_extra": 2.97,
+      "prazo": "5 - 10 Dias"
+    },
+    "TO - INTERIOR": {
+      "base": 156.5,
+      "kg_extra": 25.98,
+      "prazo": "5 - 10 Dias"
+    },
+    "TO - CAPITAL": {
+      "base": 137.29,
+      "kg_extra": 20.33,
+      "prazo": "4 - 8 Dias"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "modulo-dos-correios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API de estimativas históricas de frete Terra Protege em Node.js e Python",
+  "main": "calculo.js",
+  "scripts": {
+    "start": "node api.js",
+    "test": "node --test test_api.test.js"
+  },
+  "engines": { "node": ">=22" }
+}

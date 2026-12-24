@@ -1,0 +1,7 @@
+FROM node:24-slim
+WORKDIR /app
+COPY api.js calculo.js tarifas.json faixas.json package.json ./
+ENV HOST=0.0.0.0 PORT=8000 NODE_ENV=production
+USER node
+EXPOSE 8000
+CMD ["node", "api.js"]
